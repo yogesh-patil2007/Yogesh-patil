@@ -1,17 +1,4 @@
-# message  = input("enter the code:")
-# words = message.split()
-# import random
-# letters = "abcdefghijklmnopqrstuvwxyz"
-#                                                                                    # print(words)
-# for word in words:
-#    if len(word) < 3:
-#       print(word[::-1])
-#    elif len(word) >= 3:
-#     hello =  (word[1:] + word[0])
-#     for i in range(3):
-#      random_char = random.choice(letters)
-#      byy = random_char + hello 
-#      print (byy)
+
 prefer = input("what you want to do code/decode: ")
 
 import random

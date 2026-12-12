@@ -1,0 +1,32 @@
+import random
+
+print("Welcome to the Number Guessing Game!")
+print("I have selected a number between 0 and 10.")
+print("You have only 7 attempts to guess it.\n")
+
+no = random.randint(0, 100)
+attempt = 0
+
+while attempt < 10:
+
+    hello = int(input("Guess the number: "))
+    attempt = attempt + 1
+
+    if hello > no:
+        print("TOO HIGH! Try Again.")
+
+    elif hello < no:
+        print("TOO LOW! Try Again.")
+
+    else:
+        print("Correct! You Won!")
+        print("Total attempts:", attempt)
+        break
+
+    if attempt == 10:
+        print("\nGame Over! Ghee Khatam!")
+        print("The correct number was:", no)
+
+    else:
+        print("Attempts remaining:", 10 - attempt)
+        print()
